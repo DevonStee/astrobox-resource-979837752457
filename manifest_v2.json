@@ -27,24 +27,32 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/COLOR CARDS RW6.bin",
-      "versionCode": 65536,
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "新增 REDMI Watch 6 版，五种颜色"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复长按没有“样式”入口：现在可以长按切换五种颜色"
         }
       ]
     },
     "xmrw5": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/COLOR CARDS RW5.bin",
-      "versionCode": 65536,
+      "versionCode": 65537,
       "updatelogs": [
         {
           "version": "1.0.0",
           "content": "新增 REDMI Watch 5 版，五种颜色"
+        },
+        {
+          "version": "1.0.1",
+          "content": "修复长按没有“样式”入口：现在可以长按切换五种颜色"
         }
       ]
     },
